@@ -1,0 +1,22 @@
+{
+  "No Helmet": {
+    "fine": 1000,
+    "section": "MV Act 194D"
+  },
+  "No Seatbelt": {
+    "fine": 1000,
+    "section": "MV Act 194B"
+  },
+  "Overspeeding": {
+    "fine": 2000,
+    "section": "MV Act 183"
+  },
+  "Mobile While Driving": {
+    "fine": 5000,
+    "section": "MV Act 184"
+  },
+  "Drunk Driving": {
+    "fine": 10000,
+    "section": "MV Act 185"
+  }
+}
